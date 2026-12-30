@@ -79,13 +79,13 @@ SecureAuth/
 │   ├── 03_registration_success.png
 │   ├── 04_terminal_otp.png
 │   ├── 05_email_verification.png
-│   ├── 06_verification_success.png
-│   ├── 07_login.png
-│   ├── 08_dashboard.png
-│   ├── 09_forgot_password.png
-│   ├── 10_reset_password.png
-│   ├── 11_password_reset_success.png
-│   └── 12_logout.png
+│   ├── 06_reset_password.png
+│   ├── 07_password_reset_success.png
+│   ├── 08__logout.png
+│  
+│   
+│   
+│  
 │
 └── docs/
     └── SecureAuth_Project_Report.pdf
@@ -252,13 +252,9 @@ The `screenshots/` directory contains application screenshots demonstrating:
 3. Registration success.
 4. OTP generation in the terminal.
 5. OTP verification.
-6. Successful email verification.
-7. User login.
-8. Personalised dashboard.
-9. Forgot password.
-10. Password reset.
-11. Password reset success.
-12. Logout.
+6. Password reset.
+7. Password reset success.
+8. Logout.
 
 The architecture diagram is also included in this directory.
 
