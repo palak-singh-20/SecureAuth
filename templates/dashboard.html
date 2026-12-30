@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard | SecureAuth{% endblock %}
+
+{% block content %}
+
+<div class="container mt-5">
+
+    <div class="auth-card mx-auto text-center">
+
+        <h2>Welcome, {{ user.name }}!</h2>
+
+        <p>Your SecureAuth account dashboard.</p>
+
+        <hr>
+
+        <h5>Account Information</h5>
+
+        <p><strong>Name:</strong> {{ user.name }}</p>
+
+        <p><strong>Email:</strong> {{ user.email }}</p>
+
+        <p>
+            <strong>Account Status:</strong>
+            {% if user.is_verified %}
+                <span class="badge bg-success">Verified</span>
+            {% else %}
+                <span class="badge bg-warning text-dark">Not Verified</span>
+            {% endif %}
+        </p>
+
+        <p>
+            <strong>Joined:</strong> {{ user.created_at }}
+        </p>
+
+        <a href="{{ url_for('logout') }}"
+           class="btn btn-primary w-100 mt-3">
+            Logout
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}
