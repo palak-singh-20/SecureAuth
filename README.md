@@ -324,7 +324,7 @@ This is a proposed production architecture. The current SQLite application has n
 The detailed project report, including objectives, architecture, implementation, testing, and scalability recommendations, is available at:
 
 ```text
-docs/SecureAuth_Project_Report.pdf
+https://drive.google.com/file/d/1T001WVzRgn3e5rX8OPrNW553pyVqmRoc/view?usp=sharing
 ```
 
 ---
